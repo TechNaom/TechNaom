@@ -2,7 +2,9 @@
 
 **GenAI Solution Architect &middot; Forward Deployed AI Solutions Engineer &middot; SRE & Automation Lead**
 
-📍 Hyderabad, India &nbsp;|&nbsp; 📧 [technaom@gmail.com](mailto:technaom@gmail.com) &nbsp;|&nbsp; 🔗 [linkedin.com/in/manohar-p-b89916aa](https://linkedin.com/in/manohar-p-b89916aa)
+📍 Hyderabad, India &nbsp;|&nbsp; 📧 [technaom@gmail.com](mailto:technaom@gmail.com) &nbsp;|&nbsp; 🔗 [linkedin.com/in/manohar-papasani-b89916aa](https://linkedin.com/in/manohar-papasani-b89916aa) &nbsp;|&nbsp; 🌐 [manoharpapasani.pages.dev](https://manoharpapasani.pages.dev)
+
+📣 Every post also on [Bluesky](https://bsky.app/profile/manoharpapa.bsky.social) · [Dev.to](https://dev.to/technaom) · [Facebook](https://www.facebook.com/340486599487719)
 
 [![rag-projects](https://img.shields.io/badge/build-rag--projects-2E6BB8)](https://github.com/TechNaom/rag-projects)
 [![genai-lab](https://img.shields.io/badge/build-genai--lab-16274A)](https://github.com/TechNaom/genai-lab)
@@ -33,7 +35,7 @@
 | | |
 |---|---|
 | **[rag-projects](https://github.com/TechNaom/rag-projects)** | End-to-end RAG architecture — chunking, retrieval, generation, and evaluation, built from scratch on Python, LangChain, Chroma DB, scikit-learn, and Ollama/Groq for generation. |
-| **[genai-lab](https://github.com/TechNaom/genai-lab)** | A personal engineering blog/knowledge base for AI content — Next.js frontend, FastAPI backend, Markdown-based publishing, deployed as containerized services on Render. |
+| **[genai-lab](https://github.com/TechNaom/genai-lab)** | A personal engineering blog/knowledge base for AI content — Next.js frontend, FastAPI backend, Markdown-based publishing. My live R&D site is now [manoharpapasani.pages.dev](https://manoharpapasani.pages.dev). |
 
 **Core strengths:** GenAI solution architecture &middot; RAG & vector search (ChromaDB, FAISS) &middot; LLMOps & multi-model orchestration (LangChain, LangSmith, Galileo) &middot; agentic automation pipelines &middot; SRE & incident response (RCA, SLO/SLI) &middot; Python engineering &middot; AWS & CI/CD.
 
@@ -48,4 +50,4 @@ I occasionally turn what I build into free, structured learning material — sam
 
 ---
 
-📫 Open to conversations on GenAI architecture, LLMOps, and enterprise AI adoption — reach me at **[technaom@gmail.com](mailto:technaom@gmail.com)** or **[LinkedIn](https://linkedin.com/in/manohar-p-b89916aa)**.
+📫 Open to conversations on GenAI architecture, LLMOps, and enterprise AI adoption — reach me at **[technaom@gmail.com](mailto:technaom@gmail.com)**, **[LinkedIn](https://linkedin.com/in/manohar-papasani-b89916aa)** or my website, **[manoharpapasani.pages.dev](https://manoharpapasani.pages.dev)**.
