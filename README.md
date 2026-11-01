@@ -4,7 +4,7 @@
 
 📍 Hyderabad, India &nbsp;|&nbsp; 📧 [technaom@gmail.com](mailto:technaom@gmail.com) &nbsp;|&nbsp; 🔗 [linkedin.com/in/manohar-papasani-b89916aa](https://linkedin.com/in/manohar-papasani-b89916aa) &nbsp;|&nbsp; 🌐 [manoharpapasani.pages.dev](https://manoharpapasani.pages.dev)
 
-📣 Every post also on [Bluesky](https://bsky.app/profile/manoharpapa.bsky.social) · [Dev.to](https://dev.to/technaom) · [Facebook](https://www.facebook.com/340486599487719)
+📣 Every post also on [Bluesky](https://bsky.app/profile/manoharpapa.bsky.social) · [Dev.to](https://dev.to/technaom) · [Facebook](https://www.facebook.com/ManoharPapasani1982)
 
 [![rag-projects](https://img.shields.io/badge/build-rag--projects-2E6BB8)](https://github.com/TechNaom/rag-projects)
 [![genai-lab](https://img.shields.io/badge/build-genai--lab-16274A)](https://github.com/TechNaom/genai-lab)
