@@ -126,7 +126,6 @@ My lab runs **36 AI agents built in under two months**, on track to 200. They re
 | Project | What it is |
 |---|---|
 | 🏗️ **ai-agent-platform** | Production multi-agent + multi-RAG platform with first-class evaluation and observability |
-| ☁️ **AWS Memo Builder** | Agentic memo generation on AWS — LangGraph, Bedrock, AgentCore and vector search |
 | 📄 **doc-intel-mcp** | Document-intelligence MCP server on AWS: catalog, section tree and hybrid index for agents |
 | 📰 **linkedin-branding-engine** | Daily AI-news → LinkedIn pipeline: Tavily top-10, cost-tiered LLM writer, quality gate, publisher |
 | 🕸️ **agentic-content-engine** | LangGraph agents that write grounded posts — the build behind the public design |
