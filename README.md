@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://manoharpapasani.pages.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00B4D8&center=true&vCenter=true&width=720&lines=I+ship+production+GenAI%2C+not+notebook+demos.;~14%2C300+engineer-hours+saved+a+year+at+enterprise+scale.;RAG+%E2%80%A2+Agents+%E2%80%A2+MCP+%E2%80%A2+Evals+%E2%80%A2+Observability.;Founder%2C+TechNaom+AI+Labs." alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00B4D8&center=true&vCenter=true&width=720&lines=I+ship+production+GenAI%2C+not+notebook+demos.;36+AI+agents+in+my+digital+workforce+%E2%80%94+and+growing.;~14%2C300+engineer-hours+saved+a+year+at+enterprise+scale.;RAG+%E2%80%A2+Agents+%E2%80%A2+MCP+%E2%80%A2+Evals+%E2%80%A2+Observability.;Founder%2C+TechNaom+AI+Labs." alt="Typing intro" />
   </a>
 </p>
 
@@ -37,12 +37,24 @@ I run **TechNaom AI Labs**, my independent GenAI R&D lab, where I build in the o
 
 <table>
 <tr>
-<td align="center" width="25%"><h2>~14.3K</h2><sub>engineer-hours saved / year</sub></td>
-<td align="center" width="25%"><h2>28,600+</h2><sub>reviews automated / year (4×)</sub></td>
-<td align="center" width="25%"><h2>10,000+</h2><sub>prompts in enterprise library</sub></td>
-<td align="center" width="25%"><h2>28</h2><sub>awards incl. 1 Platinum</sub></td>
+<td align="center" width="20%"><h2>36</h2><sub>AI agents in my digital workforce</sub></td>
+<td align="center" width="20%"><h2>~14.3K</h2><sub>engineer-hours saved / year</sub></td>
+<td align="center" width="20%"><h2>28,600+</h2><sub>reviews automated / year (4×)</sub></td>
+<td align="center" width="20%"><h2>10,000+</h2><sub>prompts in enterprise library</sub></td>
+<td align="center" width="20%"><h2>28</h2><sub>awards incl. 1 Platinum</sub></td>
 </tr>
 </table>
+
+---
+
+### 🧭 Career
+
+| Role | Where | Focus |
+|---|---|---|
+| **AI Developer Lead** | [Minfy](https://www.minfytech.com) — AWS / cloud-native AI systems integrator | Building production GenAI and agentic systems on AWS (Bedrock, AgentCore, LangGraph) |
+| **GenAI Solution Architect** | ValueMomentum — P&C insurance-focused IT services | GenAI solution architecture for property & casualty insurance use cases |
+| **AVP, Senior Analyst** | Bank of America | Enterprise GenAI adoption, compliance automation, SRE — 28 awards incl. Platinum |
+| **Founder** | TechNaom AI Labs | Independent GenAI R&D: agents, MCP, evals, open research and free courses |
 
 ---
 
@@ -105,6 +117,26 @@ Production-oriented **advanced RAG**: hybrid retrieval, reciprocal rank fusion a
 
 ---
 
+### 🤖 TechNaom AI Labs — a 36-agent digital workforce
+
+My lab runs **36 AI agents built in under two months**, on track to 200. They research, write, review, evaluate and publish — every post on my LinkedIn is generated and shipped by them, with quality gates, cost caps and full tracing.
+
+**Private builds** (code private, happy to walk through the architecture):
+
+| Project | What it is |
+|---|---|
+| 🏗️ **ai-agent-platform** | Production multi-agent + multi-RAG platform with first-class evaluation and observability |
+| ☁️ **AWS Memo Builder** | Agentic memo generation on AWS — LangGraph, Bedrock, AgentCore and vector search |
+| 📄 **doc-intel-mcp** | Document-intelligence MCP server on AWS: catalog, section tree and hybrid index for agents |
+| 📰 **linkedin-branding-engine** | Daily AI-news → LinkedIn pipeline: Tavily top-10, cost-tiered LLM writer, quality gate, publisher |
+| 🕸️ **agentic-content-engine** | LangGraph agents that write grounded posts — the build behind the public design |
+| 📣 **content-promotion-engine** | Multi-channel distribution (LinkedIn, X, Reddit, Dev.to, Discord) with UTM tracking and human-gated engagement |
+| 📊 **linkedin-insights-engine** | Weekly agentic flow analysing what makes AI and leadership posts perform |
+| 🔍 **ace-review-bench** | R&D bench comparing AI code reviewers (Greptile, Cubic, CodeRabbit) on real bugs |
+| 🛡️ **HackerRank Orchestrate (Oct 2026)** | Deletion-audit agent that finds "ghost data" that still exists after deletion |
+
+---
+
 ### 🎓 The *For Everyone* series — free, engineering-first courses
 
 | | | |
@@ -134,6 +166,8 @@ Production-oriented **advanced RAG**: hybrid retrieval, reciprocal rank fusion a
   <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/AWS%20Bedrock-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/AgentCore-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" />
   <img src="https://img.shields.io/badge/MCP-111111?style=flat-square&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" />
   <img src="https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white" />
@@ -141,7 +175,7 @@ Production-oriented **advanced RAG**: hybrid retrieval, reciprocal rank fusion a
   <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" />
 </p>
 
-**Core strengths:** GenAI solution architecture · RAG & vector search · agentic systems & MCP · LLMOps, evals & observability · SRE & incident response (RCA, SLO/SLI) · Python engineering · AWS & CI/CD
+**Core strengths:** GenAI solution architecture · agentic systems (LangGraph, AWS Bedrock, AgentCore) & MCP · RAG & vector search · AI evals, AI security & AI governance · LLMOps & observability · SRE & incident response (RCA, SLO/SLI) · Python engineering · AWS & CI/CD
 
 ---
 
