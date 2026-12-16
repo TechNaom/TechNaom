@@ -23,13 +23,13 @@
   <a href="https://dev.to/technaom"><img src="https://img.shields.io/badge/Dev.to-technaom-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" /></a>
   <a href="https://bsky.app/profile/manoharpapa.bsky.social"><img src="https://img.shields.io/badge/Bluesky-manoharpapa-0285FF?style=flat-square&logo=bluesky&logoColor=white" /></a>
   <a href="https://www.facebook.com/ManoharPapasani1982"><img src="https://img.shields.io/badge/Facebook-ManoharPapasani-1877F2?style=flat-square&logo=facebook&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/📍-Hyderabad%2C%20India-1E4E8C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hyderabad%2C%20India-1E4E8C?style=flat-square&logo=googlemaps&logoColor=white" />
   <img src="https://komarev.com/ghpvc/?username=TechNaom&style=flat-square&color=00B4D8&label=Profile+views" />
 </p>
 
 ---
 
-### 👋 About
+### <img src="assets/icons/hand.svg" width="24" height="24" align="center" alt=""> About
 
 **10+ years in software, now leading AI development. I architect and ship enterprise Generative AI** — RAG systems, agentic pipelines, LLMOps and deterministic automation that save real engineering time, from architecture through deployment.
 
@@ -47,7 +47,7 @@ I run **TechNaom AI Labs**, my independent GenAI R&D lab, where I build in the o
 
 ---
 
-### 🧭 Career
+### <img src="assets/icons/briefcase.svg" width="24" height="24" align="center" alt=""> Career
 
 | Role | Where | Focus |
 |---|---|---|
@@ -58,16 +58,16 @@ I run **TechNaom AI Labs**, my independent GenAI R&D lab, where I build in the o
 
 ---
 
-### 🔭 Right now
+### <img src="assets/icons/telescope.svg" width="24" height="24" align="center" alt=""> Right now
 
-- 🧪 **Open research** — making Gemma 4 on a single accelerator a reliable SWE agent ([gemma4-agentic-swe](https://github.com/TechNaom/gemma4-agentic-swe), Google DeepMind × Kaggle paper track)
-- 🪢 **Open source** — contributing to [Langfuse](https://github.com/langfuse/langfuse) LLM observability ([contribution log](https://github.com/TechNaom/open-source-contributions))
-- 🤖 **Autonomous AI in production** — a self-running daily content pipeline with hard cost caps and full tracing ([field guide](https://github.com/TechNaom/autonomous-ai-workflow-field-guide))
-- 📚 **Teaching** — the free *For Everyone* series: RAG, Agents, MCP, Evals, AI Security and more
+- <img src="assets/icons/flask-conical.svg" width="20" height="20" align="center" alt=""> **Open research** — making Gemma 4 on a single accelerator a reliable SWE agent ([gemma4-agentic-swe](https://github.com/TechNaom/gemma4-agentic-swe), Google DeepMind × Kaggle paper track)
+- <img src="assets/icons/git-pull-request.svg" width="20" height="20" align="center" alt=""> **Open source** — contributing to [Langfuse](https://github.com/langfuse/langfuse) LLM observability ([contribution log](https://github.com/TechNaom/open-source-contributions))
+- <img src="assets/icons/bot.svg" width="20" height="20" align="center" alt=""> **Autonomous AI in production** — a self-running daily content pipeline with hard cost caps and full tracing ([field guide](https://github.com/TechNaom/autonomous-ai-workflow-field-guide))
+- <img src="assets/icons/book-open.svg" width="20" height="20" align="center" alt=""> **Teaching** — the free *For Everyone* series: RAG, Agents, MCP, Evals, AI Security and more
 
 ---
 
-### 🏗️ Enterprise systems I've shipped
+### <img src="assets/icons/building-2.svg" width="24" height="24" align="center" alt=""> Enterprise systems I've shipped
 
 | System | What it does | Impact |
 |---|---|---|
@@ -78,20 +78,20 @@ I run **TechNaom AI Labs**, my independent GenAI R&D lab, where I build in the o
 
 ---
 
-### 🚀 Featured open work
+### <img src="assets/icons/rocket.svg" width="24" height="24" align="center" alt=""> Featured open work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🧠 [gemma4-agentic-swe](https://github.com/TechNaom/gemma4-agentic-swe)
+#### <img src="assets/icons/brain.svg" width="20" height="20" align="center" alt=""> [gemma4-agentic-swe](https://github.com/TechNaom/gemma4-agentic-swe)
 Open research: turning **Gemma 4 on one accelerator** into a reliable software-engineering agent. Google ADK, code-graph tools, SWE-bench-style scoring, every number published — including what didn't work.
 
 `Python` `Gemma 4` `Google ADK` `Kaggle`
 </td>
 <td width="50%" valign="top">
 
-#### ⚙️ [autonomous-ai-workflow-field-guide](https://github.com/TechNaom/autonomous-ai-workflow-field-guide)
+#### <img src="assets/icons/workflow.svg" width="20" height="20" align="center" alt=""> [autonomous-ai-workflow-field-guide](https://github.com/TechNaom/autonomous-ai-workflow-field-guide)
 How an autonomous AI workflow runs **daily in production**: serverless, $10/month hard cap enforced in code, ~750 tests, kill switch, idempotent publishing, full Langfuse tracing.
 
 `Cloudflare Workers` `GitHub Actions` `Neon` `Langfuse`
@@ -100,14 +100,14 @@ How an autonomous AI workflow runs **daily in production**: serverless, $10/mont
 <tr>
 <td width="50%" valign="top">
 
-#### 🕸️ [agentic-content-engine-design](https://github.com/TechNaom/agentic-content-engine-design)
+#### <img src="assets/icons/network.svg" width="20" height="20" align="center" alt=""> [agentic-content-engine-design](https://github.com/TechNaom/agentic-content-engine-design)
 Multi-agent design (planner → scouts → curator → writer → critic) on **self-hosted open-weight models**, built to measure whether agents beat a fixed workflow per dollar.
 
 `LangGraph` `vLLM` `Modal` `pgvector`
 </td>
 <td width="50%" valign="top">
 
-#### 📚 [enterprise-knowledge-assistant](https://github.com/TechNaom/enterprise-knowledge-assistant)
+#### <img src="assets/icons/library.svg" width="20" height="20" align="center" alt=""> [enterprise-knowledge-assistant](https://github.com/TechNaom/enterprise-knowledge-assistant)
 Production-oriented **advanced RAG**: hybrid retrieval, reciprocal rank fusion and LLM re-ranking. Plus [rag-projects](https://github.com/TechNaom/rag-projects) — end-to-end RAG with evaluation, built from scratch.
 
 `Python` `LangChain` `ChromaDB` `RRF`
@@ -117,7 +117,7 @@ Production-oriented **advanced RAG**: hybrid retrieval, reciprocal rank fusion a
 
 ---
 
-### 🤖 TechNaom AI Labs — a 36-agent digital workforce
+### <img src="assets/icons/bot.svg" width="24" height="24" align="center" alt=""> TechNaom AI Labs — a 36-agent digital workforce
 
 My lab runs **36 AI agents built in under two months**, on track to 200. They research, write, review, evaluate and publish — every post on my LinkedIn is generated and shipped by them, with quality gates, cost caps and full tracing.
 
@@ -125,49 +125,49 @@ My lab runs **36 AI agents built in under two months**, on track to 200. They re
 
 | Project | What it is |
 |---|---|
-| 🏗️ **ai-agent-platform** | Production multi-agent + multi-RAG platform with first-class evaluation and observability |
-| 📄 **doc-intel-mcp** | Document-intelligence MCP server on AWS: catalog, section tree and hybrid index for agents |
-| 📰 **linkedin-branding-engine** | Daily AI-news → LinkedIn pipeline: Tavily top-10, cost-tiered LLM writer, quality gate, publisher |
-| 🕸️ **agentic-content-engine** | LangGraph agents that write grounded posts — the build behind the public design |
-| 📣 **content-promotion-engine** | Multi-channel distribution (LinkedIn, X, Reddit, Dev.to, Discord) with UTM tracking and human-gated engagement |
-| 📊 **linkedin-insights-engine** | Weekly agentic flow analysing what makes AI and leadership posts perform |
-| 🔍 **ace-review-bench** | R&D bench comparing AI code reviewers (Greptile, Cubic, CodeRabbit) on real bugs |
-| 🛡️ **HackerRank Orchestrate (Oct 2026)** | Deletion-audit agent that finds "ghost data" that still exists after deletion |
+| <img src="assets/icons/layers.svg" width="20" height="20" align="center" alt=""> **ai-agent-platform** | Production multi-agent + multi-RAG platform with first-class evaluation and observability |
+| <img src="assets/icons/file-text.svg" width="20" height="20" align="center" alt=""> **doc-intel-mcp** | Document-intelligence MCP server on AWS: catalog, section tree and hybrid index for agents |
+| <img src="assets/icons/newspaper.svg" width="20" height="20" align="center" alt=""> **linkedin-branding-engine** | Daily AI-news → LinkedIn pipeline: Tavily top-10, cost-tiered LLM writer, quality gate, publisher |
+| <img src="assets/icons/network.svg" width="20" height="20" align="center" alt=""> **agentic-content-engine** | LangGraph agents that write grounded posts — the build behind the public design |
+| <img src="assets/icons/megaphone.svg" width="20" height="20" align="center" alt=""> **content-promotion-engine** | Multi-channel distribution (LinkedIn, X, Reddit, Dev.to, Discord) with UTM tracking and human-gated engagement |
+| <img src="assets/icons/trending-up.svg" width="20" height="20" align="center" alt=""> **linkedin-insights-engine** | Weekly agentic flow analysing what makes AI and leadership posts perform |
+| <img src="assets/icons/search-code.svg" width="20" height="20" align="center" alt=""> **ace-review-bench** | R&D bench comparing AI code reviewers (Greptile, Cubic, CodeRabbit) on real bugs |
+| <img src="assets/icons/shield-alert.svg" width="20" height="20" align="center" alt=""> **HackerRank Orchestrate (Oct 2026)** | Deletion-audit agent that finds "ghost data" that still exists after deletion |
 
 ---
 
-### 🎓 The *For Everyone* series — free, engineering-first courses
+### <img src="assets/icons/graduation-cap.svg" width="24" height="24" align="center" alt=""> The *For Everyone* series — free, engineering-first courses
 
-No signup, no paywall. Every course runs in the browser. ⭐ Star the ones you use so more learners find them.
+No signup, no paywall. Every course runs in the browser. <img src="assets/icons/star.svg" width="20" height="20" align="center" alt=""> Star the ones you use so more learners find them.
 
 | Course | What you learn | Open |
 |---|---|---|
-| 🐍 [Python](https://github.com/TechNaom/python-for-everyone) | Python from zero to interview-ready | [**Live →**](https://technaom.github.io/python-for-everyone/) |
-| 🤖 [GenAI](https://github.com/TechNaom/genai-for-everyone) | 7 weeks, 40 sessions, job-ready | [**Live →**](https://technaom.github.io/genai-for-everyone/) |
-| 🔎 [RAG](https://github.com/TechNaom/rag-for-everyone) | Retrieval, evals, portfolio projects | [**Live →**](https://technaom.github.io/rag-for-everyone/) |
-| 🦾 [Agentic AI](https://github.com/TechNaom/agentic-ai-for-everyone) | Agents, tools, multi-agent systems | [**Live →**](https://technaom.github.io/agentic-ai-for-everyone/) |
-| 🔌 [MCP](https://github.com/TechNaom/mcp-for-everyone) | Build and secure MCP servers and clients | [**Live →**](https://technaom.github.io/mcp-for-everyone/) |
-| 🧭 [Context Engineering](https://github.com/TechNaom/context-engineering-for-everyone) | Memory, budgets, compression | [**Live →**](https://technaom.github.io/context-engineering-for-everyone/) |
-| 📏 [LLM Evaluation](https://github.com/TechNaom/llm-evaluation-for-everyone) | Measure, test and trust LLM systems | [**Live →**](https://technaom.github.io/llm-evaluation-for-everyone/) |
-| 🏭 [AI Engineering](https://github.com/TechNaom/ai-engineering-for-everyone) | LLM systems in production | [**Live →**](https://technaom.github.io/ai-engineering-for-everyone/) |
-| 🛡️ [AI Security](https://github.com/TechNaom/ai-security-for-everyone) | Prompt injection, red-teaming, safe output | [**Live →**](https://technaom.github.io/ai-security-for-everyone/) |
-| 💻 [AI Coding Agents](https://github.com/TechNaom/ai-coding-agents-for-everyone) | Claude Code, Cursor, Copilot | [**Live →**](https://technaom.github.io/ai-coding-agents-for-everyone/) |
-| ♾️ [DevOps](https://github.com/TechNaom/devops-for-everyone) | 13 weeks: CI/CD, Kubernetes, IaC, SRE, MLOps | [**Live →**](https://technaom.github.io/devops-for-everyone/) |
-| 🌱 [git-actually](https://github.com/TechNaom/git-actually) | Real Git, GitHub and CI/CD practice | [**Live →**](https://technaom.github.io/git-actually/) |
+| <img src="assets/icons/terminal.svg" width="20" height="20" align="center" alt=""> [Python](https://github.com/TechNaom/python-for-everyone) | Python from zero to interview-ready | [**Live →**](https://technaom.github.io/python-for-everyone/) |
+| <img src="assets/icons/bot.svg" width="20" height="20" align="center" alt=""> [GenAI](https://github.com/TechNaom/genai-for-everyone) | 7 weeks, 40 sessions, job-ready | [**Live →**](https://technaom.github.io/genai-for-everyone/) |
+| <img src="assets/icons/search.svg" width="20" height="20" align="center" alt=""> [RAG](https://github.com/TechNaom/rag-for-everyone) | Retrieval, evals, portfolio projects | [**Live →**](https://technaom.github.io/rag-for-everyone/) |
+| <img src="assets/icons/brain-circuit.svg" width="20" height="20" align="center" alt=""> [Agentic AI](https://github.com/TechNaom/agentic-ai-for-everyone) | Agents, tools, multi-agent systems | [**Live →**](https://technaom.github.io/agentic-ai-for-everyone/) |
+| <img src="assets/icons/plug.svg" width="20" height="20" align="center" alt=""> [MCP](https://github.com/TechNaom/mcp-for-everyone) | Build and secure MCP servers and clients | [**Live →**](https://technaom.github.io/mcp-for-everyone/) |
+| <img src="assets/icons/compass.svg" width="20" height="20" align="center" alt=""> [Context Engineering](https://github.com/TechNaom/context-engineering-for-everyone) | Memory, budgets, compression | [**Live →**](https://technaom.github.io/context-engineering-for-everyone/) |
+| <img src="assets/icons/ruler.svg" width="20" height="20" align="center" alt=""> [LLM Evaluation](https://github.com/TechNaom/llm-evaluation-for-everyone) | Measure, test and trust LLM systems | [**Live →**](https://technaom.github.io/llm-evaluation-for-everyone/) |
+| <img src="assets/icons/factory.svg" width="20" height="20" align="center" alt=""> [AI Engineering](https://github.com/TechNaom/ai-engineering-for-everyone) | LLM systems in production | [**Live →**](https://technaom.github.io/ai-engineering-for-everyone/) |
+| <img src="assets/icons/shield-check.svg" width="20" height="20" align="center" alt=""> [AI Security](https://github.com/TechNaom/ai-security-for-everyone) | Prompt injection, red-teaming, safe output | [**Live →**](https://technaom.github.io/ai-security-for-everyone/) |
+| <img src="assets/icons/laptop.svg" width="20" height="20" align="center" alt=""> [AI Coding Agents](https://github.com/TechNaom/ai-coding-agents-for-everyone) | Claude Code, Cursor, Copilot | [**Live →**](https://technaom.github.io/ai-coding-agents-for-everyone/) |
+| <img src="assets/icons/infinity.svg" width="20" height="20" align="center" alt=""> [DevOps](https://github.com/TechNaom/devops-for-everyone) | 13 weeks: CI/CD, Kubernetes, IaC, SRE, MLOps | [**Live →**](https://technaom.github.io/devops-for-everyone/) |
+| <img src="assets/icons/git-branch.svg" width="20" height="20" align="center" alt=""> [git-actually](https://github.com/TechNaom/git-actually) | Real Git, GitHub and CI/CD practice | [**Live →**](https://technaom.github.io/git-actually/) |
 
-Also: 🎬 [AI Explained, Animated](https://github.com/TechNaom/ai-explained-animated) ([**Live →**](https://technaom.github.io/ai-explained-animated/)) · 🗓️ [GenAI live sessions](https://github.com/TechNaom/genai-live-sessions)
+Also: <img src="assets/icons/clapperboard.svg" width="20" height="20" align="center" alt=""> [AI Explained, Animated](https://github.com/TechNaom/ai-explained-animated) ([**Live →**](https://technaom.github.io/ai-explained-animated/)) · <img src="assets/icons/calendar.svg" width="20" height="20" align="center" alt=""> [GenAI live sessions](https://github.com/TechNaom/genai-live-sessions)
 
-### 🧩 Claude Code plugins and tools
+### <img src="assets/icons/puzzle.svg" width="24" height="24" align="center" alt=""> Claude Code plugins and tools
 
 | Project | What it does |
 |---|---|
-| 🛰️ [idea-to-orbit](https://github.com/TechNaom/idea-to-orbit) | Takes a product from rough idea to running product in seven gated stages, test-first, and keeps it running |
-| 💬 [buddy](https://github.com/TechNaom/buddy) | Free-first, self-hosted AI chat assistant with a rupee cost meter on every answer |
-| 🔭 [stack-scout](https://github.com/TechNaom/stack-scout) | Turns a statement of work into a verified open-source tech stack (in development) |
+| <img src="assets/icons/satellite.svg" width="20" height="20" align="center" alt=""> [idea-to-orbit](https://github.com/TechNaom/idea-to-orbit) | Takes a product from rough idea to running product in seven gated stages, test-first, and keeps it running |
+| <img src="assets/icons/message-circle.svg" width="20" height="20" align="center" alt=""> [buddy](https://github.com/TechNaom/buddy) | Free-first, self-hosted AI chat assistant with a rupee cost meter on every answer |
+| <img src="assets/icons/telescope.svg" width="20" height="20" align="center" alt=""> [stack-scout](https://github.com/TechNaom/stack-scout) | Turns a statement of work into a verified open-source tech stack (in development) |
 
 ---
 
-### 🧰 Tech I build with
+### <img src="assets/icons/wrench.svg" width="24" height="24" align="center" alt=""> Tech I build with
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,nextjs,ts,postgres,docker,kubernetes,terraform,aws,gcp,cloudflare,githubactions,linux,git&perline=14" />
@@ -198,7 +198,7 @@ Also: 🎬 [AI Explained, Animated](https://github.com/TechNaom/ai-explained-ani
 
 ---
 
-### 🏆 Recognition
+### <img src="assets/icons/trophy.svg" width="24" height="24" align="center" alt=""> Recognition
 
 **28 awards in 5 years at Bank of America** — including **1 Platinum**, the bank's highest delivery recognition, for GenAI leadership and enterprise AI adoption, plus a Gold for enablement work.
 
@@ -213,7 +213,7 @@ Also: 🎬 [AI Explained, Animated](https://github.com/TechNaom/ai-explained-ani
 
 ---
 
-### 📫 Let's talk
+### <img src="assets/icons/mail.svg" width="24" height="24" align="center" alt=""> Let's talk
 
 Open to conversations on **GenAI architecture, agentic systems, LLMOps and enterprise AI adoption**.
 Reach me at **[technaom@gmail.com](mailto:technaom@gmail.com)**, on **[LinkedIn](https://linkedin.com/in/manohar-papasani-b89916aa)**, or at **[manoharpapasani.pages.dev](https://manoharpapasani.pages.dev)**.
