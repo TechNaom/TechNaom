@@ -1,10 +1,10 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:1E4E8C,100:00B4D8&height=210&section=header&text=Manohar%20Papasani&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Developer%20Lead%20%40%20Minfy%20%E2%80%A2%20Founder%2C%20TechNaom%20AI%20Labs&descSize=18&descAlignY=58&animation=fadeIn" alt="Manohar Papasani" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:1E4E8C,100:00B4D8&height=210&section=header&text=Manohar%20Papasani&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Developer%20Lead%20%E2%80%A2%20Founder%2C%20TechNaom%20AI%20Labs&descSize=18&descAlignY=58&animation=fadeIn" alt="Manohar Papasani" />
 </p>
 
 <p align="center">
-  <b>AI Developer Lead @ <a href="https://www.minfytech.com">Minfy</a></b> &nbsp;·&nbsp; <b>Founder, TechNaom AI Labs</b> (independent GenAI R&D)<br/>
+  <b>AI Developer Lead</b> &nbsp;·&nbsp; <b>Founder, TechNaom AI Labs</b> (independent GenAI R&D)<br/>
   <sub>GenAI Solution Architecture · Agentic AI · RAG · LLMOps · SRE</sub>
 </p>
 
@@ -31,7 +31,7 @@
 
 ### 👋 About
 
-**10+ years in software, now leading AI development at Minfy. I architect and ship enterprise Generative AI** — RAG systems, agentic pipelines, LLMOps and deterministic automation that save real engineering time, from architecture through deployment.
+**10+ years in software, now leading AI development. I architect and ship enterprise Generative AI** — RAG systems, agentic pipelines, LLMOps and deterministic automation that save real engineering time, from architecture through deployment.
 
 I run **TechNaom AI Labs**, my independent GenAI R&D lab, where I build in the open: agents on open-weight models, MCP servers, eval harnesses, and autonomous workflows that run in production on a $10/month budget.
 
@@ -51,7 +51,7 @@ I run **TechNaom AI Labs**, my independent GenAI R&D lab, where I build in the o
 
 | Role | Where | Focus |
 |---|---|---|
-| **AI Developer Lead** | [Minfy](https://www.minfytech.com) — AWS / cloud-native AI systems integrator | Building production GenAI and agentic systems on AWS (Bedrock, AgentCore, LangGraph) |
+| **AI Developer Lead** | AWS / cloud-native AI systems integrator | Building production GenAI and agentic systems on AWS (Bedrock, AgentCore, LangGraph) |
 | **GenAI Solution Architect** | ValueMomentum — P&C insurance-focused IT services | GenAI solution architecture for property & casualty insurance use cases |
 | **AVP, Senior Analyst** | Bank of America | Enterprise GenAI adoption, compliance automation, SRE — 28 awards incl. Platinum |
 | **Founder** | TechNaom AI Labs | Independent GenAI R&D: agents, MCP, evals, open research and free courses |
@@ -138,12 +138,32 @@ My lab runs **36 AI agents built in under two months**, on track to 200. They re
 
 ### 🎓 The *For Everyone* series — free, engineering-first courses
 
-| | | |
+No signup, no paywall. Every course runs in the browser. ⭐ Star the ones you use so more learners find them.
+
+| Course | What you learn | Open |
 |---|---|---|
-| 🐍 [Python](https://github.com/TechNaom/python-for-everyone) · [**Live →**](https://technaom.github.io/python-for-everyone/) | 🤖 [GenAI](https://github.com/TechNaom/genai-for-everyone) (7-week program) | 🔎 [RAG](https://github.com/TechNaom/rag-for-everyone) |
-| 🦾 [Agentic AI](https://github.com/TechNaom/agentic-ai-for-everyone) | 🔌 [MCP](https://github.com/TechNaom/mcp-for-everyone) | 🧭 [Context Engineering](https://github.com/TechNaom/context-engineering-for-everyone) |
-| 📏 [LLM Evaluation](https://github.com/TechNaom/llm-evaluation-for-everyone) | 🏭 [AI Engineering](https://github.com/TechNaom/ai-engineering-for-everyone) | 🛡️ [AI Security](https://github.com/TechNaom/ai-security-for-everyone) |
-| 💻 [AI Coding Agents](https://github.com/TechNaom/ai-coding-agents-for-everyone) | ♾️ [DevOps](https://github.com/TechNaom/devops-for-everyone) | 🌱 [git-actually](https://github.com/TechNaom/git-actually) — real Git + CI/CD practice |
+| 🐍 [Python](https://github.com/TechNaom/python-for-everyone) | Python from zero to interview-ready | [**Live →**](https://technaom.github.io/python-for-everyone/) |
+| 🤖 [GenAI](https://github.com/TechNaom/genai-for-everyone) | 7 weeks, 40 sessions, job-ready | [**Live →**](https://technaom.github.io/genai-for-everyone/) |
+| 🔎 [RAG](https://github.com/TechNaom/rag-for-everyone) | Retrieval, evals, portfolio projects | [**Live →**](https://technaom.github.io/rag-for-everyone/) |
+| 🦾 [Agentic AI](https://github.com/TechNaom/agentic-ai-for-everyone) | Agents, tools, multi-agent systems | [**Live →**](https://technaom.github.io/agentic-ai-for-everyone/) |
+| 🔌 [MCP](https://github.com/TechNaom/mcp-for-everyone) | Build and secure MCP servers and clients | [**Live →**](https://technaom.github.io/mcp-for-everyone/) |
+| 🧭 [Context Engineering](https://github.com/TechNaom/context-engineering-for-everyone) | Memory, budgets, compression | [**Live →**](https://technaom.github.io/context-engineering-for-everyone/) |
+| 📏 [LLM Evaluation](https://github.com/TechNaom/llm-evaluation-for-everyone) | Measure, test and trust LLM systems | [**Live →**](https://technaom.github.io/llm-evaluation-for-everyone/) |
+| 🏭 [AI Engineering](https://github.com/TechNaom/ai-engineering-for-everyone) | LLM systems in production | [**Live →**](https://technaom.github.io/ai-engineering-for-everyone/) |
+| 🛡️ [AI Security](https://github.com/TechNaom/ai-security-for-everyone) | Prompt injection, red-teaming, safe output | [**Live →**](https://technaom.github.io/ai-security-for-everyone/) |
+| 💻 [AI Coding Agents](https://github.com/TechNaom/ai-coding-agents-for-everyone) | Claude Code, Cursor, Copilot | [**Live →**](https://technaom.github.io/ai-coding-agents-for-everyone/) |
+| ♾️ [DevOps](https://github.com/TechNaom/devops-for-everyone) | 13 weeks: CI/CD, Kubernetes, IaC, SRE, MLOps | [**Live →**](https://technaom.github.io/devops-for-everyone/) |
+| 🌱 [git-actually](https://github.com/TechNaom/git-actually) | Real Git, GitHub and CI/CD practice | [**Live →**](https://technaom.github.io/git-actually/) |
+
+Also: 🎬 [AI Explained, Animated](https://github.com/TechNaom/ai-explained-animated) ([**Live →**](https://technaom.github.io/ai-explained-animated/)) · 🗓️ [GenAI live sessions](https://github.com/TechNaom/genai-live-sessions)
+
+### 🧩 Claude Code plugins and tools
+
+| Project | What it does |
+|---|---|
+| 🛰️ [idea-to-orbit](https://github.com/TechNaom/idea-to-orbit) | Takes a product from rough idea to running product in seven gated stages, test-first, and keeps it running |
+| 💬 [buddy](https://github.com/TechNaom/buddy) | Free-first, self-hosted AI chat assistant with a rupee cost meter on every answer |
+| 🔭 [stack-scout](https://github.com/TechNaom/stack-scout) | Turns a statement of work into a verified open-source tech stack (in development) |
 
 ---
 
