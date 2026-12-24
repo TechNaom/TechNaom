@@ -18,6 +18,7 @@
   <a href="https://manoharpapasani.pages.dev"><img src="https://img.shields.io/badge/Website-manoharpapasani.pages.dev-0B1F3A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://linkedin.com/in/manohar-papasani-b89916aa"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:technaom@gmail.com"><img src="https://img.shields.io/badge/Email-technaom%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/TechNaom/free-ai-courses"><img src="https://img.shields.io/badge/Free%20AI%20Courses-12%20courses-FFC93C?style=for-the-badge&logo=bookstack&logoColor=0B1F3A" /></a>
 </p>
 <p align="center">
   <a href="https://dev.to/technaom"><img src="https://img.shields.io/badge/Dev.to-technaom-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" /></a>
@@ -137,6 +138,8 @@ My lab runs **36 AI agents built in under two months**, on track to 200. They re
 ---
 
 ### <img src="assets/icons/graduation-cap.svg" width="24" height="24" align="center" alt=""> The *For Everyone* series — free, engineering-first courses
+
+<p align="center"><a href="https://github.com/TechNaom/free-ai-courses"><b>See every course in one place: TechNaom/free-ai-courses</b></a> &nbsp;<img src="https://img.shields.io/github/stars/TechNaom/free-ai-courses?style=social" /></p>
 
 No signup, no paywall. Every course runs in the browser. <img src="assets/icons/star.svg" width="20" height="20" align="center" alt=""> Star the ones you use so more learners find them.
 
