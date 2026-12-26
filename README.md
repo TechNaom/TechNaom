@@ -1,16 +1,23 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:1E4E8C,100:00B4D8&height=210&section=header&text=Manohar%20Papasani&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Developer%20Lead%20%E2%80%A2%20Founder%2C%20TechNaom%20AI%20Labs&descSize=18&descAlignY=58&animation=fadeIn" alt="Manohar Papasani" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:1E4E8C,100:00B4D8&height=210&section=header&text=Manohar%20Papasani&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Developer%20Lead%20%E2%80%A2%20Founder%2C%20TechNaom%20AI%20R%26D%20Lab&descSize=18&descAlignY=58&animation=fadeIn" alt="Manohar Papasani" />
 </p>
 
 <p align="center">
-  <b>AI Developer Lead</b> &nbsp;·&nbsp; <b>Founder, TechNaom AI Labs</b> (independent GenAI R&D)<br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-dark.svg">
+    <img src="assets/brand/logo-light.svg" alt="TechNaom AI R&amp;D Lab" height="84">
+  </picture>
+</p>
+
+<p align="center">
+  <b>AI Developer Lead</b> &nbsp;·&nbsp; <b>Founder, TechNaom AI R&D Lab</b> (independent GenAI R&D)<br/>
   <sub>GenAI Solution Architecture · Agentic AI · RAG · LLMOps · SRE</sub>
 </p>
 
 <p align="center">
   <a href="https://manoharpapasani.pages.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00B4D8&center=true&vCenter=true&width=720&lines=I+ship+production+GenAI%2C+not+notebook+demos.;36+AI+agents+in+my+digital+workforce+%E2%80%94+and+growing.;~14%2C300+engineer-hours+saved+a+year+at+enterprise+scale.;RAG+%E2%80%A2+Agents+%E2%80%A2+MCP+%E2%80%A2+Evals+%E2%80%A2+Observability.;Founder%2C+TechNaom+AI+Labs." alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00B4D8&center=true&vCenter=true&width=720&lines=I+ship+production+GenAI%2C+not+notebook+demos.;36+AI+agents+in+my+digital+workforce+%E2%80%94+and+growing.;~14%2C300+engineer-hours+saved+a+year+at+enterprise+scale.;RAG+%E2%80%A2+Agents+%E2%80%A2+MCP+%E2%80%A2+Evals+%E2%80%A2+Observability.;Founder%2C+TechNaom+AI+R%26D+Lab." alt="Typing intro" />
   </a>
 </p>
 
@@ -34,7 +41,7 @@
 
 **10+ years in software, now leading AI development. I architect and ship enterprise Generative AI** — RAG systems, agentic pipelines, LLMOps and deterministic automation that save real engineering time, from architecture through deployment.
 
-I run **TechNaom AI Labs**, my independent GenAI R&D lab, where I build in the open: agents on open-weight models, MCP servers, eval harnesses, and autonomous workflows that run in production on a $10/month budget.
+I run **TechNaom AI R&D Lab**, my independent GenAI R&D lab, where I build in the open: agents on open-weight models, MCP servers, eval harnesses, and autonomous workflows that run in production on a $10/month budget.
 
 <table>
 <tr>
@@ -55,7 +62,7 @@ I run **TechNaom AI Labs**, my independent GenAI R&D lab, where I build in the o
 | **AI Developer Lead** | AWS / cloud-native AI systems integrator | Building production GenAI and agentic systems on AWS (Bedrock, AgentCore, LangGraph) |
 | **GenAI Solution Architect** | ValueMomentum — P&C insurance-focused IT services | GenAI solution architecture for property & casualty insurance use cases |
 | **AVP, Senior Analyst** | Bank of America | Enterprise GenAI adoption, compliance automation, SRE — 28 awards incl. Platinum |
-| **Founder** | TechNaom AI Labs | Independent GenAI R&D: agents, MCP, evals, open research and free courses |
+| **Founder** | TechNaom AI R&D Lab | Independent GenAI R&D: agents, MCP, evals, open research and free courses |
 
 ---
 
@@ -118,7 +125,7 @@ Production-oriented **advanced RAG**: hybrid retrieval, reciprocal rank fusion a
 
 ---
 
-### <img src="assets/icons/bot.svg" width="24" height="24" align="center" alt=""> TechNaom AI Labs — a 36-agent digital workforce
+### <img src="assets/icons/bot.svg" width="24" height="24" align="center" alt=""> TechNaom AI R&D Lab — a 36-agent digital workforce
 
 My lab runs **36 AI agents built in under two months**, on track to 200. They research, write, review, evaluate and publish — every post on my LinkedIn is generated and shipped by them, with quality gates, cost caps and full tracing.
 
