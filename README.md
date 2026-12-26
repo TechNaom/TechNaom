@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:1E4E8C,100:00B4D8&height=210&section=header&text=Manohar%20Papasani&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Developer%20Lead%20%E2%80%A2%20Founder%2C%20TechNaom%20AI%20R%26D%20Lab&descSize=18&descAlignY=58&animation=fadeIn" alt="Manohar Papasani" />
+  <img src="assets/brand/banner-header.svg" alt="Manohar Papasani, AI Developer Lead and Founder, TechNaom AI R&amp;D Lab" width="100%" />
 </p>
 
 <p align="center">
@@ -229,5 +229,5 @@ Open to conversations on **GenAI architecture, agentic systems, LLMOps and enter
 Reach me at **[technaom@gmail.com](mailto:technaom@gmail.com)**, on **[LinkedIn](https://linkedin.com/in/manohar-papasani-b89916aa)**, or at **[manoharpapasani.pages.dev](https://manoharpapasani.pages.dev)**.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:1E4E8C,100:0B1F3A&height=110&section=footer" />
+  <img src="assets/brand/banner-footer.svg" alt="" width="100%" />
 </p>

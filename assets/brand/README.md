@@ -9,8 +9,9 @@
 | App or website icon | `app-icon.svg` |
 | GitHub, LinkedIn or YouTube profile picture | `profile-picture.png` |
 | Link preview (GitHub social preview) | `social-preview.png` |
+| Top and bottom of the GitHub profile page | `banner-header.svg`, `banner-footer.svg` |
 
-Every file is also there as PNG. Use SVG where you can, because it stays sharp at any size.
+Every file except the banners is also there as PNG. Use SVG where you can, because it stays sharp at any size.
 
 **Colours:** navy `#0C2B57`, blue `#0F5FBF`, light blue `#6DB1F2`, amber `#FFC65C`
 
