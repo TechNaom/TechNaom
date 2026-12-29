@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://manoharpapasani.pages.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00B4D8&center=true&vCenter=true&width=720&lines=I+ship+production+GenAI%2C+not+notebook+demos.;36+AI+agents+in+my+digital+workforce+%E2%80%94+and+growing.;~14%2C300+engineer-hours+saved+a+year+at+enterprise+scale.;RAG+%E2%80%A2+Agents+%E2%80%A2+MCP+%E2%80%A2+Evals+%E2%80%A2+Observability.;Founder%2C+TechNaom+AI+R%26D+Lab." alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00B4D8&center=true&vCenter=true&width=720&lines=I+ship+production+GenAI%2C+not+notebook+demos.;67+AI+agents+in+my+digital+workforce+%E2%80%94+and+growing.;~14%2C300+engineer-hours+saved+a+year+at+enterprise+scale.;RAG+%E2%80%A2+Agents+%E2%80%A2+MCP+%E2%80%A2+Evals+%E2%80%A2+Observability.;Founder%2C+TechNaom+AI+R%26D+Lab." alt="Typing intro" />
   </a>
 </p>
 
@@ -45,7 +45,7 @@ I run **TechNaom AI R&D Lab**, my independent GenAI R&D lab, where I build in th
 
 <table>
 <tr>
-<td align="center" width="20%"><h2>36</h2><sub>AI agents in my digital workforce</sub></td>
+<td align="center" width="20%"><h2>67</h2><sub>AI agents in my digital workforce</sub></td>
 <td align="center" width="20%"><h2>~14.3K</h2><sub>engineer-hours saved / year</sub></td>
 <td align="center" width="20%"><h2>28,600+</h2><sub>reviews automated / year (4×)</sub></td>
 <td align="center" width="20%"><h2>10,000+</h2><sub>prompts in enterprise library</sub></td>
@@ -125,9 +125,9 @@ Production-oriented **advanced RAG**: hybrid retrieval, reciprocal rank fusion a
 
 ---
 
-### <img src="assets/icons/bot.svg" width="24" height="24" align="center" alt=""> TechNaom AI R&D Lab — a 36-agent digital workforce
+### <img src="assets/icons/bot.svg" width="24" height="24" align="center" alt=""> TechNaom AI R&D Lab — a 67-agent digital workforce
 
-My lab runs **36 AI agents built in under two months**, on track to 200. They research, write, review, evaluate and publish — every post on my LinkedIn is generated and shipped by them, with quality gates, cost caps and full tracing.
+My lab runs **67 AI agents**, on track to 200. They research, write, review, evaluate and publish — every post on my LinkedIn is generated and shipped by them, with quality gates, cost caps and full tracing.
 
 **Private builds** (code private, happy to walk through the architecture):
 
